@@ -1,5 +1,5 @@
 name: lumora_app
-description: AI Photo & Video HD Enhancer with iOS 18+ Liquid Glass UI.
+description: AI Photo & Video HD Enhancer with Liquid Glass UI.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -14,9 +14,11 @@ dependencies:
   shared_preferences: any
   image_picker: any
   video_player: any
-  flutter_svg: any
   url_launcher: any
   gal: any
+  google_fonts: any
+  share_plus: any
+  path_provider: any
 
 dev_dependencies:
   flutter_test:
