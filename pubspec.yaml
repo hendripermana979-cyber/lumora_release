@@ -16,6 +16,7 @@ dependencies:
   video_player: any
   flutter_svg: any
   url_launcher: any
+  gal: any
 
 dev_dependencies:
   flutter_test:
