@@ -1391,16 +1391,7 @@ class SettingsScreen extends StatelessWidget {
           .setHomeBackground(HomeBgType.video, file.path);
     }
   }
-
-  Future<void> _pickHomeVideo(BuildContext context) async {
-    final file = await ImagePicker().pickVideo(source: ImageSource.gallery);
-    if (file != null && context.mounted) {
-      await context
-          .read<CustomizationProvider>()
-          .setHomeBackground(HomeBgType.video, file.path);
-    }
-  }
-
+  
   Future<void> _pickCardImage(BuildContext context) async {
     final file = await ImagePicker().pickImage(source: ImageSource.gallery);
     if (file != null && context.mounted) {
